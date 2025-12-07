@@ -1,0 +1,27 @@
+/* Floating Blobs */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.4;
+  animation: float 12s ease-in-out infinite;
+  z-index: -1;
+}
+
+/* Different sizes, positions, and colors */
+.bg-blob1 { width: 220px; height: 220px; top: 10%; left: 5%; background-color: #c1f3ec; }
+.bg-blob2 { width: 250px; height: 250px; top: 25%; right: 10%; background-color: #eae5f8; }
+.bg-blob3 { width: 180px; height: 180px; bottom: 15%; left: 20%; background-color: #fce7f3; }
+.bg-blob4 { width: 150px; height: 150px; bottom: 10%; right: 15%; background-color: #c1f3ec; }
+.bg-blob5 { width: 200px; height: 200px; top: 40%; left: 50%; background-color: #f9e6ff; }
+
+/* Float animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25% { transform: translateY(-20px) translateX(10px); }
+  50% { transform: translateY(-40px) translateX(-10px); }
+  75% { transform: translateY(-20px) translateX(10px); }
+}
+
+
+
